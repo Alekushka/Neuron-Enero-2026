@@ -1,0 +1,563 @@
+@import url('https://fonts.googleapis.com/css2?family=Hedvig+Letters+Serif:opsz@12..24&family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap');
+
+:root {
+    /* Colors */
+    --color-text: #1f1f1f ;
+    --color-light: #f3f3f3;
+    --color-red: #E26868;
+    --color-blue: #4391F0;
+
+    /* Fonts */
+    --font-titles: 'Hedvig Letters Serif', serif;
+    --font-text: 'Instrument Sans', sans-serif;
+
+    /* Sizes */
+    --max-width: 60.25rem;
+    --max-width-xl: 90rem;
+}
+
+/* Reset CSS */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+
+}
+
+img {
+    max-width: 100%;
+    max-height: 100%;
+
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* / Reset CSS */
+
+/* Components */
+.btn {
+    padding: .625rem 2rem;
+    border-radius: 38px;
+    background-color: var(--color-text);
+    color: white;
+
+   /* @media (max-width: 45rem) {
+        width: 100%;
+    } */
+}
+
+.btn-light {
+    padding: .625rem 2rem;
+    border-radius: 38px;
+    background-color: var(--color-light);
+    color: black;
+}
+
+h1, .h1{
+    font: 400 clamp(3rem, 5vw, 4rem) var(--font-titles);
+    color: var(--color-text);
+
+}
+
+h2, .h2 {
+    font: 400 clamp(1.5rem, 5vw, 2rem) var(--font-titles);
+    color: var(--color-text);
+
+}
+
+h3, .h3 {
+    font: 400 clamp(1.1875rem, 5vw, 1.5rem) var(--font-titles);
+    color: var(--color-text);
+
+}
+
+h4, .h4 {
+    font: 500 clamp(1.0625rem, 5vw, 1.1875rem) var(--font-text);
+    color: var(--color-text);
+
+}
+
+p {
+    font: 400 .9375rem var(--font-text);
+
+}
+
+a {
+    text-decoration: none;
+    font: 500 .9375rem var(--font-text);
+}
+
+.section {
+    padding: clamp(2rem, 5vw, 4rem) 1rem;
+
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+}
+
+.light{
+    color: var(--color-light)
+}
+
+/* / Components */
+
+/* Header - Navegador */
+.header {
+    padding: clamp(16px, 5vw, 2rem);
+    display: flex;
+    justify-content: space-between;
+    max-width: var(--max-width-xl);
+    margin: 0 auto;
+}
+
+.header-image {
+    max-width: 5.75rem;
+}
+
+.header-menu {
+    
+}
+
+.header-menu ul {
+    list-style: none;
+    display: flex;
+    gap: 2rem;
+    font-family: var(--font-text);
+}
+
+
+/* First section - Banner */
+
+.home-banner {
+    background-image: url(../media/img/Home-banner.webp);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    min-height: 90vh;
+    justify-content: center;
+    align-content: center;
+    border-radius: 5px;
+    max-width: var(--max-width-xl);
+    margin: 0 auto;
+}
+
+.container-home-banner {
+    padding: .625rem;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1rem;
+    align-items: start;
+}
+
+.container-home-banner h1,.container-home-banner h4 {
+    color: var(--color-light)
+}
+
+
+
+/* Second section - About us*/
+.container-about-us {
+    display: flex;
+    flex-flow: row wrap;
+    gap: 64px;
+    align-items: center;
+
+}
+
+.container-about-us-text {
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: start;
+    gap: 2rem;
+    flex: 1 1 18.75rem;
+
+    /* @media (max-width: 720px) {
+        order: 2
+    } */
+}
+
+.container-titles {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1rem;
+
+    /* @media (max-width: 720px) {
+        order: 1
+    } */
+}
+
+.imagen-about-us {  
+    flex: 1 1 18.75rem;
+
+    /* @media (max-width: 720px) {
+        order: 0
+    } */
+}
+
+/* Third section - Icon banner */
+
+.section-icon-banner {
+
+}
+
+.container-icon-banner {
+    display: flex;
+    flex-flow: row wrap;
+}
+
+.icon-banner-card {
+    display: flex;
+    flex-flow: column nowrap;
+    flex: 1 1 12.5rem;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+.icon-banner-card-title {
+    display: flex;
+    gap: 1rem;
+
+}
+
+/* Fourth section - Everything easy*/
+ 
+.section-everything-easy{
+
+}
+
+.btn-icon {
+    display: inline-flex;
+}
+
+/* Fith section - Services */
+.section-servicios{
+
+}
+
+.container-servicios{
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 1rem;
+    gap: 1rem;
+    align-items: start;
+}
+
+.container-services-cards{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding: 1rem 0;
+    gap: 1rem;
+}
+
+.container-services-cards1{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1rem;
+}
+
+.container-services-cards1 img{
+    border-radius: 5px;
+    object-fit: cover;
+    max-height: 11.125rem;
+}
+
+/* Sixth section - Prices */
+.section-prices{
+
+}
+
+.container-prices{
+    display: flex; 
+    flex-flow: row wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+.container-prices-card{
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 2rem;
+    gap: 3rem;
+    flex: 1 1 18.75rem;
+    border-radius: 5px;
+}
+
+.prices-card-text{
+    display: flex; 
+    flex-flow: column nowrap;
+    gap: 1rem;
+    
+}
+
+.prices-card-list{
+
+}
+
+.prices-card-list ul{
+    list-style: none;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: .625rem;
+    align-items: start;
+    font-family: var(--font-text);
+}
+
+.prices-card-list-icon {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: .625rem;
+    align-items: center;
+}
+
+.btn-prices{
+    padding: .625rem 2rem;
+    gap: .625rem;
+}
+
+.price-card-light{
+    background-color: var(--color-light);
+}
+
+.price-card-dark{
+    background-color: var(--color-text);
+    color: var(--color-light)
+}
+
+.red-icon {
+    color: var(--color-red)
+}
+.price-card-link{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.price-price-card-text-1{
+    display: flex;
+    flex-flow: column nowrap;
+    align-items: center;
+}
+
+/* También se pueden hacer css anidados. Ya no tengo que crear 300 clases distintas o, al menos, ya no tengo que ponerlas por separado y puedo hacer una especie de esquelo html con el css*/
+
+/* 
+
+    <form>
+    <iframe> 
+    The for attribute of the <label> tag should be equal to the id attribute of the <input> element to bind them together.
+  
+    */
+
+/* Seventh section - Prices */
+
+.section-form{
+
+}
+
+.container-form{
+    display: flex; 
+    flex-direction: row; 
+    align-items: center; 
+    gap: 4rem;
+}
+
+.form-map{
+    flex: 0 0 auto;
+}
+
+.form-text{
+    flex: 1;
+    display: flex;
+    flex-flow: column nowrap;
+    justify-content: center;
+    gap: 2rem;
+    font-family: var(--font-text);
+}
+
+.form-text-title{
+    display: flex; 
+    flex-flow: column nowrap;
+    gap: .875rem;
+}
+
+.form-text-form {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1rem;
+}
+
+.form-text-name-surname{
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 10px;
+}
+
+
+.form-text-name-surname input {
+    flex: 1;
+    padding: 1rem 1.1875rem; 
+    border: none;
+    border-radius: 100px;
+    background-color: var(--color-light);
+
+    color: var(--color-text);
+    font-family: var(--font-text); 
+    font-size: .9375rem;
+}
+
+.form-text-form #email {
+    padding: 1rem 1.1875rem; 
+    border: none;
+    border-radius: 100px;
+    background-color: var(--color-light);
+
+    color: var(--color-text);
+    font-family: var(--font-text); 
+    font-size: .9375rem;
+}
+
+.form-text-form input::placeholder, .form-text-form select::placeholder { 
+    color: var(--color-text);
+    font-family: var(--font-text); 
+    font-size: .9375rem;
+}
+
+.form-text-form select {
+    appearance: none;
+    border: none;
+    padding: 1rem 1.1875rem; 
+    border-radius: 100px;
+    background-color: var(--color-light);
+
+    color: var(--color-text); 
+    font-size: .9375rem; 
+    font-family: var(--font-text);
+}
+
+.form-text-form input[type="submit"] {
+    padding: .75rem; 
+    border: none; 
+    border-radius: 6.25rem;
+    background-color: var(--color-blue); 
+    color: var(--color-light); 
+    font-family: var(--font-text);
+    font-size: .9375rem;
+
+}
+
+.form-text-privacy { 
+    display: flex; 
+    align-items: center; 
+    gap: 1rem;
+}
+
+/* Eighth section - Posts */
+
+.section-post{
+   
+}  
+
+.container-post{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 2rem;
+}  
+
+.post-titles{
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    align-items: center;
+
+}  
+
+.post-cards{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    padding: 1rem 0;
+    gap: 1rem;
+}  
+
+.post-cards-indv{
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1rem;
+}  
+
+.post-cards-indv img {
+    border-radius: 5px;
+}
+
+.btn-icon {
+    display: flex;
+    gap: .625rem;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn-icon span{
+    font-size: 16px;
+}
+
+/* Footer final */
+
+.section-footer {
+    padding: .625rem;
+
+}
+
+.container-footer {
+    display: flex;
+    flex-flow: column nowrap;
+    background-color: var(--color-text);
+    padding: 2rem;
+    border-radius: 5px;
+    gap: 2rem;
+    max-width: var(--max-width-xl);
+    margin: 0 auto;
+
+}
+
+.footer-titles {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    padding: 1rem 0;
+}
+
+.footer-logo {
+    max-width: 132.43px;
+}
+
+.titles-icons {
+    display: flex;
+    flex-flow: row nowrap;
+    gap: 1rem;
+}
+
+.footer-icons {
+    display: flex;
+    flex-flow: row nowrap;
+    padding: 1rem 0;
+    color: var(--color-light);
+    gap: 1.6875rem;
+    opacity: 80%;
+}
+
+@media (max-width: 45rem) {
+    .header-menu ul {
+        display: none;
+    }
+}
+
+@media (min-width: 45rem) {
+    .header-menu span {
+        display: none;
+    }
+}
