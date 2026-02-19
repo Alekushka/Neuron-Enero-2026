@@ -50,6 +50,10 @@ a {
     } */
 }
 
+.btn:hover {
+    opacity: 80%;
+}
+
 .btn-light {
     padding: .625rem 2rem;
     border-radius: 38px;
@@ -402,7 +406,7 @@ a {
 .form-text-name-surname input {
     flex: 1;
     padding: 1rem 1.1875rem; 
-    border: none;
+    border: transparent solid 1px;
     border-radius: 100px;
     background-color: var(--color-light);
 
@@ -411,15 +415,31 @@ a {
     font-size: .9375rem;
 }
 
+.form-text-name-surname input:hover {
+    border: solid 1px black;
+}
+
+.form-text-name-surname input:focus {
+    outline: none;
+}
+
 .form-text-form #email {
     padding: 1rem 1.1875rem; 
-    border: none;
+    border: transparent solid 1px;
     border-radius: 100px;
     background-color: var(--color-light);
 
     color: var(--color-text);
     font-family: var(--font-text); 
     font-size: .9375rem;
+}
+
+.form-text-form #email:hover {
+    border: solid black 1px;
+}
+
+.form-text-form #email:focus {
+    outline: none;
 }
 
 .form-text-form input::placeholder, .form-text-form select::placeholder { 
@@ -430,7 +450,7 @@ a {
 
 .form-text-form select {
     appearance: none;
-    border: none;
+    border: transparent solid 1px;
     padding: 1rem 1.1875rem; 
     border-radius: 100px;
     background-color: var(--color-light);
@@ -440,15 +460,27 @@ a {
     font-family: var(--font-text);
 }
 
+.form-text-form select:hover {
+    border: solid 1px black;
+}
+
+.form-text-form select:hover {
+    outline: none;
+}
+
 .form-text-form input[type="submit"] {
     padding: .75rem; 
-    border: none; 
+    border: transparent solid 1px; 
     border-radius: 6.25rem;
     background-color: var(--color-blue); 
     color: var(--color-light); 
     font-family: var(--font-text);
     font-size: .9375rem;
 
+}
+
+.form-text-form input[type="submit"]:hover {
+    opacity: 80%;
 }
 
 .form-text-privacy { 
@@ -560,4 +592,32 @@ a {
     .header-menu span {
         display: none;
     }
+}
+
+/* Services */
+
+.service-banner {
+    background-image: url(../media/img/Home-banner.webp);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    min-height: 18.75rem;
+    justify-content: center;
+    align-content: center;
+    border-radius: 5px;
+    max-width: var(--max-width-xl);
+    margin: 0 auto;
+}
+
+.container-service-banner {
+    padding: .625rem;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+}
+
+.container-service-banner h2 {
+    color: var(--color-light);
 }
