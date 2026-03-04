@@ -35,6 +35,12 @@ a {
     color: inherit;
 }
 
+button {
+    border: none;
+    background: none;
+    color: inherit
+}
+
 /* / Reset CSS */
 
 /* Components */
@@ -359,7 +365,7 @@ iframe {
   
     */
 
-/* Seventh section - Prices */
+/* Seventh section - Form */
 
 .section-form{
 
@@ -367,22 +373,60 @@ iframe {
 
 .container-form{
     display: flex; 
-    flex-direction: row; 
+    flex-flow: row wrap; 
     align-items: center; 
     gap: 4rem;
+    width: 100%; 
+    overflow: hidden;
 }
 
 .form-map{
-    flex: 0 0 auto;
+    flex: 1 1 100%;
+    width: 100%;
 }
 
+.form-map iframe {
+    width: 100%;    
+    height: 300px;
+    border-radius: 8px;
+    display: block;
+}
+
+@media (min-width: 45rem) {
+    .container-form {
+        flex-flow: row nowrap; 
+        gap: 4rem;
+    }
+
+    .form-map {
+        flex: 0 0 533px; 
+        width: 533px;
+    }
+
+    .form-map iframe {
+        height: 519px;
+    }
+
+    .form-text {
+        flex: 1;         
+        min-width: 0;   
+    }
+} 
+
 .form-text{
-    flex: 1;
+    flex: 1 1 100%;
+    width: 100%;
     display: flex;
     flex-flow: column nowrap;
     justify-content: center;
     gap: 2rem;
     font-family: var(--font-text);
+}
+
+@media (max-width: 30rem) {
+    .form-text-name-surname {
+        flex-direction: column;
+    }
 }
 
 .form-text-title{
@@ -401,11 +445,14 @@ iframe {
     display: flex;
     flex-flow: row nowrap;
     gap: 10px;
+    width: 100%;
 }
 
 
 .form-text-name-surname input {
-    flex: 1;
+    flex: 1 1 9.375rem;
+    min-width: 0;
+    width: 100%;
     padding: 1rem 1.1875rem; 
     border: transparent solid 1px;
     border-radius: 100px;
@@ -477,7 +524,6 @@ iframe {
     color: var(--color-light); 
     font-family: var(--font-text);
     font-size: .9375rem;
-
 }
 
 .form-text-form input[type="submit"]:hover {
@@ -627,4 +673,40 @@ iframe {
     width: 100%;
     max-height: 178px;
     object-fit: cover;
+}
+
+@media (max-width: 720px) {
+    .header-menu-toggle {
+        display: block;
+        cursor: pointer;
+    }
+
+    .header-menu.active ul {
+        display: none;
+    }
+
+    .header-menu.active ul{
+        display: flex;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh;
+        flex-direction: column;
+        background-color: var(--color-light);
+        justify-content: center;
+        z-index: 1000;
+        padding: 2rem;
+    }
+
+    .header-menu.active li a{
+        font: 400 clamp(1.5rem, 5vw, 2rem) var(--font-titles);
+    }
+
+    .header-menu-toggle-close {
+        position: absolute;
+        display: block;
+        top: 2rem;
+        right: 2rem;
+    }
 }

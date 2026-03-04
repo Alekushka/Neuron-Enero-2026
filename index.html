@@ -6,12 +6,13 @@
         <title>Proyecto Neuron</title>
         <link rel="stylesheet" href="css/index.css">
         <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+        <script src="js/index.js" defer></script>
     </head>
 
     <body>
         <header class="header">
             <img class="header-image" src="media/logo/logo-black.svg" alt="Neuron logo">
-            <nav class="header-menu">
+            <nav id="menuNav" class="header-menu active">
                 <ul>
                     <li><a href="#">Home</a></li>
                     <li><a href="#">Services</a></li>
@@ -19,8 +20,13 @@
                     <li><a href="#">News</a></li>
                     <li><a href="#">Price</a></li>
                     <li><a href="#">Contact</a></li>
+                    
+                    <li><button onclick="toggleMenu()" class="header-menu-toggle-close" aria-label="Toggle navigation menu">
+                    <span class="material-symbols-outlined">close</span></button></li>
                 </ul>
-                <span class="material-symbols-outlined">menu</span>
+                <button onclick="toggleMenu()" class="header-menu-toggle" aria-label="Toggle navigation menu">
+                    <span class="material-symbols-outlined">menu</span>
+                </button>
             </nav>
         </header>
 
